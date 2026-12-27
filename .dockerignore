@@ -1,0 +1,58 @@
+
+# Git
+.git
+.gitignore
+
+# Dependencies
+**/node_modules
+
+# Build artifacts
+**/dist
+**/.astro
+
+# Environment variables
+**/.env
+**/.env.*
+
+# Secrets
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/secrets
+**/credentials.json
+
+# Terraform
+**/.terraform
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+**/*.tfvars.json
+
+# Documentation
+docs
+README.md
+CONTRIBUTING.md
+
+# Local data
+**/jenkins_home
+**/jenkins-data
+**/docker-data
+**/prometheus-data
+**/grafana-data
+**/alertmanager-data
+**/minio-data
+
+# Logs and reports
+**/*.log
+**/coverage
+**/playwright-report
+**/test-results
+
+# Editors
+**/.vscode
+**/.idea
+
+# Operating systems
+**/.DS_Store
+**/Thumbs.db
