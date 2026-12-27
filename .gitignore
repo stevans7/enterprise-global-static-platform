@@ -155,3 +155,83 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# ==========================================
+# DEVOPS PROJECT - ADDITIONAL IGNORE RULES
+# ==========================================
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# SSH keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+projet1
+
+# Secrets
+secrets/
+credentials.json
+credentials.xml
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Docker
+docker-data/
+
+# Jenkins
+jenkins_home/
+jenkins-data/
+
+# Monitoring data
+prometheus-data/
+grafana-data/
+alertmanager-data/
+
+# MinIO
+minio-data/
+
+# Test reports
+playwright-report/
+test-results/
+coverage/
+reports/
+
+# Astro
+.astro/
+dist/
+
+# Logs
+*.log
+logs/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo

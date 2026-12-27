@@ -1,0 +1,34 @@
+
+# Normalize text files
+* text=auto eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Infrastructure
+*.tf text eol=lf
+*.tfvars text eol=lf
+
+# Configuration
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+
+# CI/CD
+Jenkinsfile text eol=lf
+Dockerfile text eol=lf
+Makefile text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
